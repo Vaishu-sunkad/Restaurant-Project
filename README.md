@@ -108,15 +108,6 @@ python check_mongo.py
 4. Push to the branch (`git push origin feature/AmazingFeature`)
 5. Open a Pull Request
 
-## License
-
-This project is licensed under the MIT License - see the LICENSE file for details.
-
-## Contact
-
-- **Author**: Vaishu Sunkad
-- **GitHub**: [@Vaishu-sunkad](https://github.com/Vaishu-sunkad)
-- **Email**: vaishu@example.com
 
 ## Acknowledgments
 
